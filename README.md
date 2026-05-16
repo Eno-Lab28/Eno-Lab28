@@ -12,7 +12,7 @@ My journey in electrical and electronics engineering has led me to develop a pas
 |
 | skill                                      | Associated Project
 |--------------------------------------------|------------------------------------------------|
-|SIEM Implementation and Log Analysis        | <a href="https:google.com">Detection Lab</a>   |
+|SIEM Implementation and Log Analysis        | <a href="https://github.com/Eno-Lab28/-Login-Log-Analysis-using-Splunk-Enterprise-/blob/main/README.md"> Login Log analysis using splunk enterprise</a>   |
 |
 ## Tools
 
@@ -30,7 +30,7 @@ My journey in electrical and electronics engineering has led me to develop a pas
    <a href="https://www.coursera.org/professional-certificates/google-cybersecurity"><img src="https://img.shields.io/badge/Google-Cybersecurity%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
 
    ## Projects
-   - Detection Lab
+   - <a href="https://github.com/Eno-Lab28/-Login-Log-Analysis-using-Splunk-Enterprise-/blob/main/README.md"> Login Log analysis using splunk enterprise</a> 
    - Test Project
 
 ## Connect with me
