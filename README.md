@@ -13,20 +13,28 @@ My journey in electrical and electronics engineering has led me to develop a pas
 | skill                                      | Associated Project
 |--------------------------------------------|------------------------------------------------|
 |SIEM Implementation and Log Analysis        | <a href="https:google.com">Detection Lab</a>   |
-
+|
 ## Tools
 
-##SIEM
+## SIEM & Mointoring
 <div>
     <a href="https://wazuh.com"><img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" /></a>
    <a href="https://www.splunk.com"><img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Network
+<div>
+   <a href="https://www.netacad.com/courses/packet-tracer"><img src="https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" /></a>
+    <a href="https://www.wireshark.org"><img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" /></a>
+    
+   ## Certification
+   <a href="https://www.coursera.org/professional-certificates/google-cybersecurity"><img src="https://img.shields.io/badge/Google-Cybersecurity%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
+
+   ## Projects
+   - Detection Lab
+   - Test Project
+
+## Connect with me
+
+<a href="mailto:enoating69@email.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
+</a>
