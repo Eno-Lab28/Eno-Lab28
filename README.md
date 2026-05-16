@@ -1,4 +1,4 @@
-# Hello, I'm ATING ENO
+# Hello, I'm ENO
 <a href="https://linkedin.com/in/eno-ating-687a572a0"><img src="https://img.shields.io/badge/LinkedIn-Eno%20Ating-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 [Brief Introduction]
